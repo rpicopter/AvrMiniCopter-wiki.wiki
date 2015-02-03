@@ -22,7 +22,7 @@ Once connected you should check if your wiring is correct by sending requests to
 
 Alternatively you can use AVRSPI_CMD command line when having shell access.
 
-### Use your existing Raspberry Pi OS
+#### Use your existing Raspberry Pi OS
 * ensure you have /dev/spi* devices (SPIDEV kernel module loaded)
 * Setup Apache + PHP
 * Git clone AvrMiniCopter and issue make in RPi folder to compile avrcontroller & avrspi* 
