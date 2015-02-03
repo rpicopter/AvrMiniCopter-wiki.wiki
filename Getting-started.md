@@ -29,4 +29,4 @@ Alternatively you can use AVRSPI_CMD command line when having shell access.
 * compile arduino code - see arduino folder; this will create build*/ardunio.hex which you will need to flash onto your arduino
 * Git clone Utils folder for WWW
 
-You can use any scripting and/or programming language. Use AVRSPI provided for communication.
+TBC...
