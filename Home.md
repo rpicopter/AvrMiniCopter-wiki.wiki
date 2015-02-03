@@ -8,11 +8,11 @@ You will need AVR board (like Arduino Pro Mini) and Raspberry Pi or similar (SPI
 
 <table>
 <tr><td>Page</td><td>Description</td></tr>
-<tr><td><a href="features">Features</a></td><td>Current AvrMiniCopter feature list</td></tr>
-<tr><td><a href="requirements">Requirements</a></td><td>List of required parts</td></tr>
-<tr><td>Getting started</td><td>How to start using AvrMiniCopter</td></tr>
-<tr><td>Design</td><td>The architecture of AvrMiniCopter</td></tr>
-<tr><td>Wiring</td><td>How to connect all devices</td></tr>
-<tr><td>FAQ</td><td>Frequently Asked Questions</td></tr>
-<tr><td>TODO</td><td>Work in progress and roadmap</td></tr>
+<tr><td><a href="Features">Features</a></td><td>Current AvrMiniCopter feature list</td></tr>
+<tr><td><a href="Requirements">Requirements</a></td><td>List of required parts</td></tr>
+<tr><td><a href="Getting-started">Getting started</a></td><td>How to start using AvrMiniCopter</td></tr>
+<tr><td><a href="Design">Design</a></td><td>The architecture of AvrMiniCopter</td></tr>
+<tr><td><a href="Wiring">Wiring</a></td><td>How to connect all devices</td></tr>
+<tr><td><a href="FAQ">FAQ</a></td><td>Frequently Asked Questions</td></tr>
+<tr><td><a href="TODO">TODO</a></td><td>Work in progress and roadmap</td></tr>
 </table>
