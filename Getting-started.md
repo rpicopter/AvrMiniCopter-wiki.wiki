@@ -1,30 +1,28 @@
-There are number of ways of getting you started depending on what you need.
+### Getting started
 
-These are:
+Before you can start you should have a quadcopter built and the controller board wired as described in the wiring section.
+
+Once you have a quadcopter built there are two ways to start:
 * use the provided image
 * use your existing Raspberry Pi OS (i.e. Raspbian)
 
+##### Use provided image
 The easiest way is to download the provided Raspberry Pi image and flash it into SD card (min 256Mb).
+You can find the images in here: https://github.com/rpicopter/AvrMiniCopter-images
 
-In any case the first thing you will need is to interface Raspberry Pi with Arduino/AVR over SPI.
+On the very first boot the device will reboot itself couple of time to setup a filesystem and tweak things up.
 
-See [Wiring](https://github.com/rpicopter/AvrMiniCopter/wiki/Wiring) for more details.
+It will also discover any USB Wifi or Bluetooth dongles and create a network so you can connect to it.
 
-### Use provided image
-* Wire up everything (do not mount any propellers)
-* Download and flash the image
-* Plug WIFI dongle
-* Power up your RPi (this will take a minute or two while your RPi reboots 2 times when booting for the first time)
-* RPiCopter WIFI network will appear - default passcode is 01234
+For Wifi this will be an ad-hoc 'RPiCopter' network, for bluetooth a 'rpicopter' device will appear. Please refer to FAQ for more information.
 
-If you prefer to use bluetooth connection you will need to enter your bluetooth device address into /etc/bluetooth/pin file.
+Next you will need to flash the Arduino image. There are 2 images provided - one for MPU6050 and the other for MPU9150. Download the one you need and flash it as described in: <a href="FAQ#avrflash">FAQ</a>
 
-The web interface: http://10.0.1.1 (for blueooth) http://10.0.2.1 (for Wifi)
+Once connected you should check if your wiring is correct by sending requests to AvrMiniCopter. For this connect to AvrMiniCopter web interface and navigate to 'WebSocket Debug' page. Send a status check request as described in the Commands section.
 
-To flash your Arduino - copy the image/hex file into /avr folder and RPi will take care of it.
+Alternatively you can use AVRSPI_CMD command line when having shell access.
 
 ### Use your existing Raspberry Pi OS
-* Wire everything
 * ensure you have /dev/spi* devices (SPIDEV kernel module loaded)
 * Setup Apache + PHP
 * Git clone AvrMiniCopter and issue make in RPi folder to compile avrcontroller & avrspi* 
