@@ -6,7 +6,7 @@ Once you have a quadcopter built there are two ways to start:
 * use the provided image
 * use your existing Raspberry Pi OS (i.e. Raspbian)
 
-##### Use provided image
+#### Use provided images
 The easiest way is to download the provided Raspberry Pi image and flash it into SD card (min 256Mb).
 You can find the images in here: https://github.com/rpicopter/AvrMiniCopter-images
 
