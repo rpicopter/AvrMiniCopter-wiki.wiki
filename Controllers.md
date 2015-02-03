@@ -21,3 +21,5 @@
 - for altitude hold to work and be engaged the throttle information needs to be sent on regular basis; otherwise AvrMiniCopter assumes a malfunction occurred and will feed an idle PWM signal to all motors
 
 - AvrMiniCopter cannot infer when user panic occurs and as such the controller should have adequate implementation of such behavior, i.e. some users expect to have alt hold switched off when throttle is put to minimum or maximum value
+
+- If you need to store any config files that should be configurable through the WWW, place a standalone index_NAME.php file into /var/www/addons/ directory
