@@ -7,6 +7,7 @@ You will need AVR board (like Arduino Pro Mini) and Raspberry Pi or similar (SPI
 <table>
 <tr><td>Page</td><td>Description</td></tr>
 <tr><td><a href="features">Features</a></td><td>Current AvrMiniCopter feature list</td></tr>
+<tr><td><a href="requirements">Requirements</a></td><td>List of required parts</td></tr>
 <tr><td>Getting started</td><td>How to start using AvrMiniCopter</td></tr>
 <tr><td>Design</td><td>The architecture of AvrMiniCopter</td></tr>
 <tr><td>Wiring</td><td>How to connect all devices</td></tr>
