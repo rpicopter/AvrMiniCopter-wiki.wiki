@@ -1,4 +1,5 @@
 ## Requirements
+This list includes only items required to create a AvrMiniCopter controller board for your quadcopter:
 * Odroid-W or Raspberry Pi board
 * AVR board (i.e. Arduino Pro mini 16Mhz, 32kb)
 * MPU6050 or MPU9150 gyro
