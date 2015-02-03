@@ -5,13 +5,7 @@ This list includes only items required to create a AvrMiniCopter controller boar
 * MPU6050 or MPU9150 gyro
 * RPi camera (optional)
 * BMP085 / BMP180 barometer (optional)
+* WIFI USB dongle or Bluetooth USB dongle for communication
 
-For WIFI flying you will need:
-* WIFI dongle that supports hostapd
-* Android device
 
-For Bluetooth flying:
-* Bluetooth USB dongle 
-* PS3 gamepad controller
-
-Alternatively you can get away without any of the controllers and use a command line for flying if you really wish.
+You will also need to decide how do you want to control your quadcopter. See <a href="Controllers">Controllers</a> section for details.
