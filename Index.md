@@ -5,8 +5,8 @@ The vision throughout the project was to create a controller that can be easily 
 You will need AVR board (like Arduino Pro Mini) and Raspberry Pi or similar (SPI capable) board. The AVR only activity is to read sensors and stabilise the quadcopters while Raspberry Pi is free to do any other tasks. You can play around with Raspberry Pi and program it in any way you want without affecting stability of your quadcopter. You can use any language like python, c/c++, java or even bash scripts without worrying about the performance. As an example Raspberry Pi can do 3g communication, video recording, charting and waypoint navigation all in parallel while AVR will take care of the quadcopter itself.
 
 <table>
-<tr><td>[Features](features)Page</td><td>Description</td></tr>
-<tr><td>Features</td><td>Current AvrMiniCopter feature list</td></tr>
+<tr><td>Page</td><td>Description</td></tr>
+<tr><td><a href="features">Features</a></td><td>Current AvrMiniCopter feature list</td></tr>
 <tr><td>Getting started</td><td>How to start using AvrMiniCopter</td></tr>
 <tr><td>Design</td><td>The architecture of AvrMiniCopter</td></tr>
 <tr><td>Wiring</td><td>How to connect all devices</td></tr>
