@@ -18,6 +18,6 @@
 - throttle messages should be directly passed to AvrMiniCopter (without the use of any proxies)
 	- this is to ensure that if the controller malfunctions or disconnects AvrMiniCopter stops receiving throttle information
 
-- for altitude hold to work and be engaged the throttle information needs to be send on regular basis; otherwise AvrMiniCopter assumes a malfunction occurred and will feed an idle PWM signal to all motors
+- for altitude hold to work and be engaged the throttle information needs to be sent on regular basis; otherwise AvrMiniCopter assumes a malfunction occurred and will feed an idle PWM signal to all motors
 
 - AvrMiniCopter cannot infer when user panic occurs and as such the controller should have adequate implementation of such behavior, i.e. some users expect to have alt hold switched off when throttle is put to minimum or maximum value
