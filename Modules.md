@@ -7,7 +7,7 @@
 
 <tr><td><a href="https://github.com/rpicopter/AvrMiniCopter-AvrBaro">Baro</td><td>A simple process that reads attached I2C barometer in a loop and passes calculated altitude to AVRSPI.</td></tr>
 
-<tr><td><a href="https://github.com/rpicopter/AvrMiniCopter-Camera">Camera</td><td>A standalone process providing FPV funcitonality to AvrMiniCopter</td></tr>
+<tr><td><a href="https://github.com/rpicopter/AvrMiniCopter-Camera">Camera</td><td>A standalone process providing FPV functionality to AvrMiniCopter</td></tr>
 
 </table>
 
