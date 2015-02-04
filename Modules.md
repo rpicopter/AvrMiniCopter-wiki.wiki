@@ -10,4 +10,4 @@
 </table>
 
 
-For the list of controllers see [Controllers](Controllers)
+For the list of controller modules see [Controllers](Controllers)
