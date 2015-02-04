@@ -8,3 +8,6 @@
 <tr><td><a href="https://github.com/rpicopter/AvrMiniCopter-AVRBARO">AVRBARO</td><td>A simple process that reads attached I2C barometer in a loop and passes calculated altitude to AVRSPI.</td></tr>
 
 </table>
+
+
+For the list of controllers see [Controllers](Controllers)
