@@ -8,7 +8,7 @@ The following has to be wired up together:
 ### RPi <-> Arduino
 There are plenty of manuals and howto available online. Personally, I’ve decided to go for a voltage divider on AVR->RPi wire. But if you do not mind to shorten the RPi/Odroid life span you can connect it directly without any dividers or level shifters.
 
-http://mitchtech.net/raspberry-pi-arduino-spi/
+http://mitchtech.net/raspberry-pi-arduino-spi/  
 http://tansi.info/rp/interfacing5v.html
 
 The RPi->AVR wire does not require any additions. 
