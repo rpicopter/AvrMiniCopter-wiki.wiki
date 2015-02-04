@@ -5,6 +5,6 @@
 
 <tr><td>AVRSPI_CMD</td><td>Command line interface to AVRSPI. Can be used to issue request from the shell.</td></tr>
 
-<tr><td>AVRBAO</td><td>Barometer reader - a simple process that reads attached I2C barometer in a loop and passes the altitude to AVRSPI</td></tr>
+<tr><td>AVRBARO</td><td>Barometer reader - a simple process that reads attached I2C barometer in a loop and passes the altitude to AVRSPI</td></tr>
 
 </table>
