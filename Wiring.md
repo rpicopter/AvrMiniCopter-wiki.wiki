@@ -6,14 +6,20 @@ The following has to be wired up together:
 
 
 ### RPi <-> Arduino
-There are plenty of manuals and howto available online. Personally, I’ve decided to go for a voltage divider on AVR->RPi wire with 2x1k Ω resistors. The RPi->AVR wire does not require any additions. 
+There are plenty of manuals and howto available online. Personally, I’ve decided to go for a voltage divider on AVR->RPi wire. But if you do not mind to shorten the RPi/Odroid life span you can connect it directly without any dividers or level shifters.
+
+http://mitchtech.net/raspberry-pi-arduino-spi/
+http://tansi.info/rp/interfacing5v.html
+
+The RPi->AVR wire does not require any additions. 
 
 You should not need SS line connected.
+
 ```
 [Arduino PIN]      [RPi PIN]        [Description]
 Any ground  -----  Any ground       Both board should share the same ground
 13  -------------  CLK              SPI clock
-12  --V divider--  MISO             SPI communication from Arduino to RPi
+12  -------------  MISO             SPI communication from Arduino to RPi
 11  -------------  MOSI             SPI communication from RPi to Arduino
 RST  ------------  25               RPi can reset Arduino (very useful for automatic flashing)
 5V power  -------  5V power         Provided RPi is connected to 5V battery (or BEC) 
@@ -21,7 +27,11 @@ RST  ------------  25               RPi can reset Arduino (very useful for autom
 ```
 
 ### Arduino <-> MPU6050/MPU9150
-You will need to interface AVR with your MPU6050/MPU9150 using I2C.
+You will need to interface AVR with your MPU6050/MPU9150 using I2C. You do not need interrupt line.
+You can power up you MPU with 5V on VDD and connect ground GND. There are two I2C data lines that need to be connected to Arduino I2C pins:
+SDA (data)
+SCL (clock)
+
 
 ### Arduino -> ESC + motors
-Connect your ESCs to Arduino on PWM pins.
+Connect your ESCs to Arduino on any of the PWM pins.
