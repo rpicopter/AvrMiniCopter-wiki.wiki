@@ -9,9 +9,10 @@
 <tr><td><img width="100px" src="https://raw.githubusercontent.com/rpicopter/AvrMiniCopter-wiki/master/images/ps3.jpg"/></td><td><a href="https://github.com/rpicopter/AvrMiniCopter-PS3">AvrMiniCopter-PS3</a></td><td>A simple PS3 gamepad controller over bluetooth</td></tr>
 
 <tr><td><img width="100px" src=""/></td><td><a href="">QuadCopter</a></td><td>Touch based WIFI controller for Android devices</td></tr>
-</table>
 
 <tr><td><img width="100px" src=""/></td><td><a href="https://github.com/rpicopter/AvrMiniCopter-iOS">iOS</a></td><td>iOS FPV client</td></tr>
+
+</table>
 
 
 ***Best practices for developing additional controllers***
