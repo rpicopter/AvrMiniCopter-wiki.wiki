@@ -34,4 +34,5 @@ SCL (clock)
 
 
 ### Arduino -> ESC + motors
-Connect your ESCs to Arduino on any of the PWM pins.
+Connect your ESCs to Arduino on any of the PWM pins. The following PINs should be used:
+3, 5, 6 and 9 
