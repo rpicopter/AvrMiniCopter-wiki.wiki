@@ -7,6 +7,9 @@
 * "What is AvrMiniCopter IP address?":#ip
 * "How do I change WIFI settings?":#wifichange
 * "How do I test my setup?":#setuptest
+* "How to adjust PIDs inflight?":#inflightpid
+* "What failsafe does AvrMiniCopter have?":#failsafe
+* "My quadcopter crashed or did something unexpected!":#bug
 * "What range will I be getting?":#range
 
 <a name="start"/><b>Q: How do I start?</b>
@@ -62,6 +65,15 @@ You can also connect AvrMiniCopter to your existing Access Point. To do so:
 Navigate to AvrMiniCopter WWW, select "Live Charts" and select "Accel". This should start showing u acceleration values for your AvrMiniCopter. This proves that the communication between IMU<->AVR<->ODROID is working as it should.
 
 You can also use "Websock Debug" to send direct messages to AVR and check for correct response. See help on "Websock Debug" screen.
+
+<a name="inflightpid"/><b>Q: How to adjust PIDs inflight?</b>
+If you controller does not support inflight PID adjustment you will need to send a custom command. To do so you can use the web interface or through linux shell.
+
+<a name="failsafe"/><b>Q: What failsafe does AvrMiniCopter have?</b>
+If you loose reception or you controller develops malfunction AvrMiniCopter will start its failsafe procedure. Normally it is engaged after 3sec of loosing connection. In failsafe, AvrMiniCopter will try to self-land using hover throttle as defined by its config. If failsafe runs longer than 20sec AvrMiniCopter will switch off all motors. The 20sec limit can be changed in the config (command 20).
+
+<a name="bug"/><b>Q: My quadcopter crashed or did something unexpected!</b>
+This can happen for number of reasons. For example this can be caused by your setup (i.e. interference), configuration issue (i.e. pid not adjusted properly), or there is a bug in the code. When you quadcopter crashed try to retrieve the current status using command '255 0'. This will help us investigate the problem.
 
 <a name="range"/><b>Q: What range will I be getting?</b>
 This very much depends on the devices used. In terms of bluetooth this will be limited to around 50 meters.
